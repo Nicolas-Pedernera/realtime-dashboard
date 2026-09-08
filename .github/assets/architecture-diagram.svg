@@ -1,0 +1,32 @@
+<svg viewBox="0 0 900 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="dtitle ddesc">
+  <title id="dtitle">Arquitectura del dashboard en tiempo real</title>
+  <desc id="ddesc">El backend realtime-sync-engine se conecta por WebSocket al hook usePriceFeed, que maneja reconexión con backoff del lado del cliente, alimenta el estado de React y renderiza en el dashboard.</desc>
+  <rect width="900" height="420" fill="#0a0e17"/>
+
+  <rect x="300" y="30" width="300" height="60" rx="8" fill="none" stroke="#f59e0b" stroke-width="2"/>
+  <text x="450" y="55" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#f8fafc" font-weight="600">realtime-sync-engine</text>
+  <text x="450" y="75" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8">(backend)</text>
+
+  <line x1="450" y1="90" x2="450" y2="130" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="470" y="115" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8">WebSocket (ws://localhost:8080)</text>
+
+  <rect x="280" y="130" width="340" height="70" rx="8" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <text x="450" y="160" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#f8fafc" font-weight="600">usePriceFeed()</text>
+  <text x="450" y="180" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#94a3b8">reconexión con backoff del lado del cliente</text>
+
+  <line x1="450" y1="200" x2="450" y2="240" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="280" y="240" width="340" height="60" rx="8" fill="none" stroke="#a855f7" stroke-width="2"/>
+  <text x="450" y="275" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#f8fafc" font-weight="600">React state (latest + history)</text>
+
+  <line x1="450" y1="300" x2="450" y2="340" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="330" y="340" width="240" height="55" rx="8" fill="none" stroke="#22c55e" stroke-width="2"/>
+  <text x="450" y="373" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#f8fafc" font-weight="600">Dashboard UI</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#64748b"/>
+    </marker>
+  </defs>
+</svg>
